@@ -1,0 +1,7 @@
+node_modules/
+
+# Secrets
+.env
+.env.*
+client_secret*.json
+*credentials*.json

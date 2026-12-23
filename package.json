@@ -1,0 +1,13 @@
+{
+  "name": "google-search-console-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Setup guides for connecting Google's hosted Search Console MCP server to Claude",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-endpoint.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
