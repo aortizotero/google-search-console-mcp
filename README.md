@@ -4,7 +4,7 @@ Connect Google Search Console to Claude through the MCP server that Google hosts
 
 There is no server to build or host. This repository contains setup guides for two ways to connect, and a script that checks whether the endpoint still behaves as described here.
 
-> **Status (2026-12-23):** the endpoint, its OAuth metadata and the Claude Code registration command have been tested. Signing in with a real Google account has **not** been tested yet for either option. We found no official Google documentation for this endpoint, so it may change without notice.
+> **Status (2026-12-23):** the endpoint, its OAuth metadata and the Claude Code registration command have been tested. Option 2 has been tested with a real Google account: both tools returned data in Claude Code through the claude.ai connector. Signing in with Option 1 has **not** been tested yet. We found no official Google documentation for this endpoint, so it may change without notice.
 
 ## Choose an option
 

@@ -7,7 +7,7 @@ Setup guides for connecting Google's hosted Search Console MCP server to Claude.
 - This repository does not implement an MCP server. Google hosts it.
 - Keep `scripts/check-endpoint.js` free of dependencies and credentials.
 - If the check fails, update the script and the guides together.
-- State clearly what has been tested. Real sign-in is still untested for both options.
+- State clearly what has been tested. Real sign-in works for Option 2 (2026-12-23) and is still untested for Option 1.
 - Never read, print or commit OAuth client secrets.
 
 ## Architecture layers
